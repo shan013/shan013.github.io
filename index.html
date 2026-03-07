@@ -1,1609 +1,559 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <title>Shan Thomas - Personal Portfolio</title>
-    <meta name="description" content="Personal Portfolio Template">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <!--fonts-->
-    <link href="https://fonts.googleapis.com/css?family=Poppins:300,300i,400,400i,500,500i,600,600i,700,700i,800,800i&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/bootstrap-custom.css">
-    <link rel="stylesheet" href="assets/css/ionicons.min.css">
-    <link rel="stylesheet" href="assets/css/tiny-slider.css">
-    <link rel="stylesheet" href="assets/css/lity.min.css">
-    <link rel="stylesheet" href="assets/css/simplebar.min.css">
-    <link rel="stylesheet" href="assets/css/jquery.mb.YTPlayer.min.css">
-    <link rel="stylesheet" href="assets/css/main.css">
-    <link id="color-scheme" rel="stylesheet" href="assets/css/main-darkgreen.css">
-    <link rel="stylesheet" href="assets/css/custom.css">
-    <link rel="stylesheet" href="main.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <!-- ─── Primary SEO ─── -->
+  <title>Shan Thomas — UI Developer & Web Designer</title>
+  <meta name="description" content="Shan Thomas is a UI Developer and Web Designer with 7+ years of experience building websites with HTML, CSS, WordPress, Webflow, Figma, and more."/>
+  <meta name="keywords" content="Shan Thomas, UI Developer, Web Designer, HTML Developer, WordPress Developer, Webflow Designer, Figma, Frontend Developer, Email Developer"/>
+  <meta name="author" content="Shan Thomas"/>
+  <meta name="robots" content="index, follow"/>
 
+  <!-- ─── Canonical URL (update to your actual domain) ─── -->
+  <link rel="canonical" href="https://shan013.github.io/"/>
+
+  <!-- ─── Open Graph (Facebook, Instagram link previews, LinkedIn, WhatsApp) ─── -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://shan013.github.io/"/>
+  <meta property="og:title" content="Shan Thomas — UI Developer & Web Designer"/>
+  <meta property="og:description" content="UI Developer & Web Designer with 7+ years of experience. Specialising in HTML, WordPress, Webflow, Figma, Shopify, and email development."/>
+  <meta property="og:image" content="https://shan013.github.io/"/>
+  <!-- og:image should be a 1200x630px image of you or your work — update the path above -->
+
+  <!-- ─── Twitter / X Card ─── -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Shan Thomas — UI Developer & Web Designer"/>
+  <meta name="twitter:description" content="UI Developer & Web Designer with 7+ years of experience. HTML, WordPress, Webflow, Figma, Shopify & more."/>
+  <meta name="twitter:image" content="https://shan013.github.io/"/>
+
+  <!-- ─── Schema.org Structured Data (helps Google understand who you are) ─── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shan Thomas",
+    "jobTitle": "UI Developer & Web Designer",
+    "description": "UI Developer and Web Designer with 7+ years of experience building websites and digital experiences.",
+    "url": "https://shan013.github.io/",
+    "email": "shanthomas013@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/shan-thomas-01305/",
+      "https://www.instagram.com/sha_an____/",
+      "https://www.facebook.com/shanthomas05/"
+    ],
+    "knowsAbout": ["HTML", "CSS", "JavaScript", "WordPress", "Webflow", "Figma", "Shopify", "Email Development", "UI Design", "Web Design"]
+  }
+  </script>
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+<body>
 
-<body class="theme-dark">
-
-    <!-- Preloader-->
-    <!--<div class="preloader">
-        <div class="preloader-block">
-            <div class="preloader-icon"><span class="loading-dot loading-dot-1"></span><span class="loading-dot loading-dot-2"></span><span class="loading-dot loading-dot-3"></span></div>
-        </div>
+  <!-- ── NAV ── -->
+  <nav>
+    <div class="container">
+      <a href="#hero" class="nav-logo">Shan<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#footer">Contact</a></li>
+      </ul>
     </div>
-    <div id="overlay-effect"></div> -->
+  </nav>
 
-    <!-- Navbar-->
-    <nav class="navbar-expand-md navbar fixed-top" id="navbar"><a class="navbar-brand" data-scroll="" href="#home-area">
-            <!-- Navbar Logo-->
-            <img class="img-fluid" src="assets/images/logo.svg" alt="Logo">
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <!-- Text -->
+        <div>
+          <div class="hero-availability fade-up">Available for new opportunities</div>
+          <h1 class="hero-name fade-up delay-1">Shan<br><span>Thomas.</span></h1>
+          <p class="hero-role fade-up delay-2">UI Developer</p>
+          <p class="hero-bio fade-up delay-3">
+            I craft clean, fast, and visually compelling websites — from pixel-perfect HTML builds to
+            custom WordPress themes and Webflow projects that make brands stand out.
+          </p>
+          <a href="mailto:shanthomas013@gmail.com" class="hero-cta fade-up delay-4">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Get in touch
+          </a>
+        </div>
+
+        <!-- Photo -->
+        <div class="hero-photo-wrap fade-up delay-3">
+          <div class="hero-photo-frame">
+            <!-- Replace src with your actual photo path, e.g. src="photo.jpg" -->
+            <img src="assets/images/mee-.jpg" alt="">
+            <!-- Uncomment to use a real photo:
+            <img src="your-photo.jpg" alt="Alex Morgan">
+            -->
+          </div>
+          <div class="hero-badge">
+            <div class="hero-badge-num">7+</div>
+            <div class="hero-badge-text">Years of<br>Experience</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience">
+    <div class="container">
+      <div class="exp-header">
+        <span class="label">Career</span>
+        <h2 class="section-title">Work Experience</h2>
+      </div>
+      <div class="exp-list">
+
+        <div class="exp-item">
+          <div class="exp-years">2023 — Present</div>
+          <div class="exp-body">
+            <div class="exp-title">Web Designer</div>
+            <div class="exp-company">Gateway Marketing Digital</div>
+            <p class="exp-desc">
+              Led the design and development of 7+ client websites using WordPress, Webflow, and other no-code platforms, working with marketing teams to build conversion-focused landing pages. Also handled website deployment, hosting setup, DNS configuration, marketing emails, and Shopify store maintenance.
+            </p>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-years">2022 — 2023</div>
+          <div class="exp-body">
+            <div class="exp-title">HTML Developer</div>
+            <div class="exp-company">Riosis Pvt Ltd</div>
+            <p class="exp-desc">
+              Built responsive HTML/CSS interfaces and maintained WordPress sites for e-commerce and
+              corporate clients.
+            </p>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-years">2022</div>
+          <div class="exp-body">
+            <div class="exp-title">HTML Developer</div>
+            <div class="exp-company">Exiox Software Solutions</div>
+            <p class="exp-desc">
+              Converted Figma and design mockups into responsive HTML/CSS websites for small businesses and startups, supporting the process from development to final deployment.
+            </p>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-years">2020 - 2022</div>
+          <div class="exp-body">
+            <div class="exp-title">Web Designer</div>
+            <div class="exp-company">Doodlezz India Pvt Ltd</div>
+            <p class="exp-desc">
+              Converted design mockups into HTML/CSS pages and supported HTML emails, graphic design, and basic video editing for client projects.
+            </p>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-years">2019 - 2020</div>
+          <div class="exp-body">
+            <div class="exp-title">UI Engineer</div>
+            <div class="exp-company">Penodia IT Solutions</div>
+            <p class="exp-desc">
+              Started my career building responsive small business websites using WordPress, Elementor, and HTML/CSS, while gaining hands-on experience with JavaScript, jQuery, animations, and pixel-perfect layouts.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EDUCATION ── -->
+  <section id="education">
+    <div class="container">
+      <span class="label">Background</span>
+      <h2 class="section-title">Education</h2>
+      <div class="edu-grid">
+
+        <div class="edu-card">
+          <div class="edu-degree">BA Animation & Graphic Design</div>
+          <div class="edu-school">MG University</div>
+          <div class="edu-year">2015 — 2018</div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-degree">Diploma in Multimedia & Animation</div>
+          <div class="edu-school">G-Tec Computer Education</div>
+          <div class="edu-year">2012 — 2014</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TOOLS ── -->
+  <section id="tools">
+    <div class="container">
+      <span class="label">Tech Stack</span>
+      <h2 class="section-title">Tools &amp; Technologies</h2>
+
+      <div class="tools-category">
+        <div class="tools-cat-label">Development</div>
+        <div class="tools-grid">
+          <div class="tool-card">
+            <div class="tool-icon icon-html">
+              <svg viewBox="0 0 32 32" width="28" height="28"><path d="M4 3l2.4 26.4L16 32l9.6-2.6L28 3H4z" fill="#E44D26"/><path d="M16 29.4l7.8-2.1 2-22.3H16v24.4z" fill="#F16529"/><path d="M11 13h5V10H7.7l.8 9H16v-3h-4.7l-.3-3zM16 22h-.1l-3.9-1-.3-3H9l.5 6 6.5 1.8V22z" fill="#fff"/><path d="M16 13v3h4.4l-.4 4.9-4 1.1v3l6.5-1.8.9-10H16z" fill="#fff"/></svg>
+            </div>
+            <span class="tool-name">HTML5</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon icon-css">
+              <svg viewBox="0 0 32 32" width="28" height="28"><path d="M4 3l2.4 26.4L16 32l9.6-2.6L28 3H4z" fill="#1572B6"/><path d="M16 29.4l7.8-2.1 2-22.3H16v24.4z" fill="#33A9DC"/><path d="M11 13h5V10H7.7l.8 9H16v-3h-4.7l-.3-3zM16 22h-.1l-3.9-1-.3-3H9l.5 6 6.5 1.8V22z" fill="#fff"/><path d="M16 13v3h4.4l-.4 4.9-4 1.1v3l6.5-1.8.9-10H16z" fill="#fff"/></svg>
+            </div>
+            <span class="tool-name">CSS3</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon" style="background:rgba(247,223,30,0.12);">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="4" fill="#F7DF1E"/><text x="5" y="23" font-size="13" font-weight="900" fill="#000" font-family="Arial">JS</text></svg>
+            </div>
+            <span class="tool-name">JavaScript</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon" style="background:rgba(204,102,153,0.12);">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="4" fill="#CC6699"/><text x="5" y="23" font-size="11" font-weight="900" fill="#fff" font-family="Arial">SCSS</text></svg>
+            </div>
+            <span class="tool-name">SCSS</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon" style="background:rgba(6,182,212,0.12);">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="4" fill="#06B6D4"/><text x="5" y="23" font-size="10" font-weight="900" fill="#fff" font-family="Arial">TW</text></svg>
+            </div>
+            <span class="tool-name">Tailwind</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tools-category">
+        <div class="tools-cat-label">CMS &amp; Page Builders</div>
+        <div class="tools-grid">
+          <div class="tool-card">
+            <div class="tool-icon icon-wp">
+              <svg viewBox="0 0 32 32" width="28" height="28"><circle cx="16" cy="16" r="14" fill="#21759B"/><path d="M3 16C3 9 9 3 16 3c3.3 0 6.3 1.3 8.5 3.4L7 22.5C4.6 20.4 3 18.4 3 16zm24.8-2.5C28 14.3 28 15.2 28 16c0 4.6-2.5 8.7-6.2 10.9l5-14.2c.5-1.2.8-2.2.8-3.1 0-.3 0-.6-.1-.9zM16 29c-2.4 0-4.7-.7-6.6-1.9l7-20.4c1.5.6 3 1 3.6 2.8l3 8.3L16 29z" fill="#fff"/></svg>
+            </div>
+            <span class="tool-name">WordPress</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon icon-wf">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="8" fill="#4400FF"/><text x="6" y="22" font-size="16" font-weight="900" fill="white" font-family="Arial">W</text></svg>
+            </div>
+            <span class="tool-name">Webflow</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon" style="background:rgba(250,100,0,0.12);">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="6" fill="#FA6400"/><text x="5" y="23" font-size="11" font-weight="900" fill="#fff" font-family="Arial">EL</text></svg>
+            </div>
+            <span class="tool-name">Elementor</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon" style="background:rgba(255,210,0,0.12);">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="6" fill="#FFD200"/><text x="5" y="22" font-size="12" font-weight="900" fill="#000" font-family="Arial">Wix</text></svg>
+            </div>
+            <span class="tool-name">Wix</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon" style="background:rgba(0,0,0,0.3);">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="6" fill="#222"/><text x="5" y="23" font-size="10" font-weight="900" fill="#fff" font-family="Arial">SQS</text></svg>
+            </div>
+            <span class="tool-name">Squarespace</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon" style="background:rgba(149,191,71,0.12);">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="6" fill="#95BF47"/><text x="5" y="23" font-size="10" font-weight="900" fill="#fff" font-family="Arial">SHO</text></svg>
+            </div>
+            <span class="tool-name">Shopify</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon" style="background:rgba(255,100,50,0.12);">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="6" fill="#FF6432"/><text x="5" y="23" font-size="10" font-weight="900" fill="#fff" font-family="Arial">SW</text></svg>
+            </div>
+            <span class="tool-name">Swipepages</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tools-category">
+        <div class="tools-cat-label">Design</div>
+        <div class="tools-grid">
+          <div class="tool-card">
+            <div class="tool-icon icon-fig">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect x="9" y="2" width="14" height="9" rx="4.5" fill="#FF7262"/><rect x="9" y="11" width="14" height="9" rx="4.5" fill="#A259FF"/><rect x="9" y="20" width="9" height="9" rx="4.5" fill="#0ACF83"/><circle cx="22" cy="15.5" r="4.5" fill="#1ABCFE"/><rect x="9" y="11" width="9" height="9" rx="0" fill="#FF7262"/></svg>
+            </div>
+            <span class="tool-name">Figma</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon icon-ps">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="4" fill="#001E36"/><text x="4" y="22" font-size="14" font-weight="900" fill="#31A8FF" font-family="Arial">Ps</text></svg>
+            </div>
+            <span class="tool-name">Photoshop</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon icon-ai">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="4" fill="#310000"/><text x="4" y="22" font-size="14" font-weight="900" fill="#FF9A00" font-family="Arial">Ai</text></svg>
+            </div>
+            <span class="tool-name">Illustrator</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon" style="background:rgba(255,97,62,0.12);">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="4" fill="#FF613E"/><text x="4" y="22" font-size="14" font-weight="900" fill="#fff" font-family="Arial">Xd</text></svg>
+            </div>
+            <span class="tool-name">Adobe XD</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon" style="background:rgba(0,0,0,0.3);">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="4" fill="#9999FF"/><text x="4" y="22" font-size="14" font-weight="900" fill="#000" font-family="Arial">Pr</text></svg>
+            </div>
+            <span class="tool-name">Premiere Pro</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tools-category">
+        <div class="tools-cat-label">Email Development</div>
+        <div class="tools-grid">
+          <div class="tool-card">
+            <div class="tool-icon" style="background:rgba(9,179,87,0.12);">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="6" fill="#09B357"/><text x="5" y="23" font-size="10" font-weight="900" fill="#fff" font-family="Arial">ML</text></svg>
+            </div>
+            <span class="tool-name">MailerLite</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon" style="background:rgba(64,154,205,0.12);">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="6" fill="#409ACD"/><text x="5" y="23" font-size="10" font-weight="900" fill="#fff" font-family="Arial">KAJ</text></svg>
+            </div>
+            <span class="tool-name">Kajabi</span>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon" style="background:rgba(3,159,128,0.12);">
+              <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="6" fill="#039F80"/><text x="5" y="23" font-size="10" font-weight="900" fill="#fff" font-family="Arial">KLV</text></svg>
+            </div>
+            <span class="tool-name">Klaviyo</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── FEATURED WORK ── -->
+  <section id="work">
+    <div class="container">
+      <span class="label">Portfolio</span>
+      <h2 class="section-title">Featured Work</h2>
+      <div class="work-grid">
+
+        <!-- Project 1 -->
+        <a href="https://brindledigital.com/" target="_blank" rel="noopener" class="project-card">
+          <div class="project-thumb">
+            <div class="project-thumb-placeholder">
+              <img src="assets/images/brindle.jpg" alt="">
+            </div>
+            <div class="project-overlay">
+              <div class="project-overlay-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tech">WordPress / GeneratePress</span>
+            <div class="project-name">Brand Agency Website</div>
+          </div>
         </a>
-        <span class="navbar-menu ml-auto" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" role="button"><span class="btn-line"></span></span>
-        <div class="collapse navbar-collapse order-1 order-lg-0" id="navbarSupportedContent">
-            <!-- Navbar menu-->
-            <ul class="navbar-nav ml-auto">
-                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
-                <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li> <!--
-                <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li> -->
-                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
 
-    <!-- Home-->
-    <section class="home-area element-cover-bg" id="home">
-        <div class="container h-100">
-            <div class="row h-100 align-items-center justify-content-center">
-                <div class="col-12 col-lg-8 home-content text-center">
-                    <h1 class="home-name">Shan <span>Thomas</span></h1>
-                    <h4 class="cd-headline clip home-headline">I’m a <span class="cd-words-wrapper single-headline"><b class="is-visible">Developer</b><b>Designer</b></span></h4>
-                </div>
+        <!-- Project 2 -->
+        <a href="https://medspa-marketing.agency/" target="_blank" rel="noopener" class="project-card">
+          <div class="project-thumb">
+              <div class="project-thumb-placeholder">
+              <img src="assets/images/medspa.jpg" alt="">
             </div>
-        </div>
-
-        <div class="fixed-wrapper">
-            <!-- Languages list
-            <div class="fixed-block block-left">
-                <ul class="list-unstyled languages-list">
-                    <li><a href="#0"><span class="single-language">ENG</span></a></li>
-                    <li><a href="#0"><span class="single-language">JAP</span></a></li>
-                </ul>
-            </div> -->
-            <!-- Social media icons-->
-            <div class="fixed-block block-right">
-                <ul class="list-unstyled social-icons">
-                    <!--<li><a href="#0"><i class="icon ion-logo-twitter"></i></a></li>-->
-                    <li><a href="https://www.facebook.com/shanthomas05"><i class="icon ion-logo-facebook"></i></a></li>
-                    <li><a href="https://www.linkedin.com/in/shan-thomas-01305/"><i class="icon ion-logo-linkedin"></i></a></li>
-                    <!--<li><a href="#0"><i class="icon ion-logo-github"></i></a></li>-->
-                    <li><a href="https://www.instagram.com/sha_an____/"><i class="icon ion-logo-instagram"></i></a></li>
-                    <li><a href="https://www.youtube.com/channel/UC67kLxwzsAuLB5HsK5E1KuA"><i class="icon ion-logo-youtube"></i></a></li>
-                </ul>
+            <div class="project-overlay">
+              <div class="project-overlay-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </div>
             </div>
-        </div>
-    </section>
+          </div>
+          <div class="project-info">
+            <span class="project-tech">Webflow</span>
+            <div class="project-name">Brand Agency Website</div>
+          </div>
+        </a>
 
-    <!-- About lightbox-->
-    <div class="lightbox-wrapper" id="about" data-simplebar>
-        <div class="container">
-            <div class="lightbox-close">
-                <div class="close-btn" data-modal-close=""><span class="btn-line"></span></div>
+        <!-- Project 3 -->
+        <a href="https://www.sevensigma.in/" target="_blank" rel="noopener" class="project-card">
+          <div class="project-thumb">
+            <div class="project-thumb-placeholder">
+              <img src="assets/images/seven-sigma.jpg" alt="">
             </div>
-            <div class="row">
-                <div class="col-12">
-                    <div class="lightbox-content">
-                        <div class="row">
-                            <div class="col-12">
-                                <div class="section-heading page-heading">
-                                    <p class="section-description">Get to know me</p>
-                                    <h2 class="section-title">About Me</h2>
-                                    <div class="animated-bar"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Info section-->
-                        <div class="info-section single-section">
-                            <div class="row">
-                                <!-- Picture part-->
-                                <div class="col-12 col-lg-4 info-img"><img class="img-fluid img-thumbnail" src="assets/images/info-img.jpg" alt="About Picture"></div>
-                                <!-- Content part-->
-                                <div class="col-12 col-lg-8 info-content">
-                                    <div class="content-block">
-                                        <h2 class="content-subtitle">Who am i?</h2>
-                                        <h6 class="content-title">I'm Shan Thomas, a UI/UX Developer</h6>
-                                        <div class="content-description">
-                                            <p>I'm a creative chameleon with a knack for storytelling. I kicked off my journey in animation and graphic design, earning my BA in 2018. As my skills matured, so did my career. I cut my teeth as a video editor, dabbled in responsive web design with WordPress wizards like GeneratePress and Elementor, and even moonlighted as a globe-trotting web and graphic designer during the pandemic.</p>
-
-<p>In 2022, I leveled up again, joining Exiox Technologies for some on-site wizardry. Now, I'm orchestrating digital magic remotely from Trivandrum as part of Riosis Pvt Ltd. My passion? Crafting visually stunning and user-friendly websites, always in tune with the latest trends.</p>
-
-<p>Dive into my portfolio, and let's chat about crafting something extraordinary together!</p>
-                                        </div>
-                                        <address class="content-info">
-                                            <div class="row">
-                                                <div class="col-12 col-md-6 single-info"><span>Name:</span>
-                                                    <p>Shan Thomas</p>
-                                                </div>
-                                                <div class="col-12 col-md-6 single-info"><span>Email:</span>
-                                                    <p><a href="mailto:shanthomas013@gmail.com">shanthomas013@gmail.com</a></p>
-                                                </div>
-                                            </div>
-                                            <div class="row">
-                                                <div class="col-12 col-md-6 single-info"><span>Age:</span>
-                                                    <p>28</p>
-                                                </div>
-                                                <div class="col-12 col-md-6 single-info"><span>From:</span>
-                                                    <p>Karyavattom, India</p>
-                                                </div>
-                                            </div>
-                                        </address>
-                                        <div class="d-block d-sm-flex align-items-center"><a class="btn content-download button-main button-scheme" href="https://drive.google.com/drive/folders/1SnNAigIQa4AHBsXBKUNecd9_zYPOTNNz?usp=share_link" target="_blank">Download CV</a>
-                                            <ul class="list-unstyled list-inline content-follow">
-                                                <!--<li class="list-inline-item"><a href="#0"><i class="icon ion-logo-twitter"></i></a></li>-->
-                                                <li class="list-inline-item"><a href="https://www.instagram.com/sha_an____/"><i class="icon ion-logo-instagram"></i></a></li>
-                                                <li class="list-inline-item"><a href="https://www.linkedin.com/in/shan-thomas-01305/"><i class="icon ion-logo-linkedin"></i></a></li>
-                                                <!--<li class="list-inline-item"><a href="#0"><i class="icon ion-logo-github"></i></a></li>-->
-                                                <li class="list-inline-item"><a href="https://www.facebook.com/shanthomas05"><i class="icon ion-logo-facebook"></i></a></li>
-                                                <li class="list-inline-item"><a href="https://www.youtube.com/channel/UC67kLxwzsAuLB5HsK5E1KuA"><i class="icon ion-logo-youtube"></i></a></li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Services section-->
-                        <div class="services-section single-section">
-                            <div class="row">
-                                <div class="col-12">
-                                    <div class="section-heading">
-                                        <p class="section-description">Services i offer...</p>
-                                        <h2 class="section-title">My Services</h2>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <!-- Single service-->
-                                <div class="col-12 col-md-6 col-lg-4">
-                                    <div class="single-service"><i class="icon service-icon ion-logo-css3"></i>
-                                        <h6 class="service-title">HTML Conversion</h6>
-                                        <p class="service-description">Pixel perfect design to development conversion</p>
-                                    </div>
-                                </div>
-                                <!-- Single service-->
-                                <div class="col-12 col-md-6 col-lg-4">
-                                    <div class="single-service"><i class="icon service-icon ion-md-images"></i>
-                                        <h6 class="service-title">UI Design</h6>
-                                        <p class="service-description">Up-to-date with the latest UI trends, techniques, and technologies </p>
-                                    </div>
-                                </div>
-                                <!-- Single service-->
-                                <div class="col-12 col-md-6 col-lg-4">
-                                    <div class="single-service"><i class="icon service-icon ion-logo-ionic"></i>
-                                        <h6 class="service-title">Video Editing</h6>
-                                        <p class="service-description">Reordering and fine-tuning the content to ensure the logical sequencing.</p>
-                                    </div>
-                                </div>
-                                <!-- Single service-->
-                                <div class="col-12 col-md-6 col-lg-4">
-                                    <div class="single-service"><i class="icon service-icon ion-logo-wordpress"></i>
-                                        <h6 class="service-title">Web Development</h6>
-                                        <p class="service-description">Develop responsive page layouts and templates.</p>
-                                    </div>
-                                </div>
-                                <!-- Single service-->
-                                <div class="col-12 col-md-6 col-lg-4">
-                                    <div class="single-service"><i class="icon service-icon ion-md-move"></i>
-                                        <h6 class="service-title">Fully Responsive</h6>
-                                        <p class="service-description">Update websites responsive and browser compatible.</p>
-                                    </div>
-                                </div>
-                                <!-- Single service-->
-                                <div class="col-12 col-md-6 col-lg-4">
-                                    <div class="single-service"><i class="icon service-icon ion-ios-rocket"></i>
-                                        <h6 class="service-title">3D Modeling</h6>
-                                        <p class="service-description">Artistic demonstration and Modeling for Characters, Environments & Vehicles. </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Testimonials section
-                        <div class="testimonials-section single-section">
-                            <div class="row">
-                                <div class="col-12">
-                                    <div class="section-heading">
-                                        <p class="section-description">What my clients think about me</p>
-                                        <h2 class="section-title">Testimonials</h2>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="my-slider">
-                                <div class="slider-item">
-                                    <!-- Single review
-                                    <div class="single-review swiper-slide">
-                                        <div class="review-header d-flex justify-content-between">
-                                            <div class="review-client">
-                                                <div class="media"><img class="img-fluid rounded-circle client-avatar" src="assets/images/client-1.jpg" alt="Client">
-                                                    <div class="client-details">
-                                                        <h6 class="client-name">Julia Sakura</h6><span class="client-role">Envato Customer</span>
-                                                    </div>
-                                                </div>
-                                            </div><i class="icon ion-md-quote review-icon"></i>
-                                        </div>
-                                        <p class="review-content">Emma did an excellent creative job, addressing our request quickly, and also providing her own graphic insight, being open to feedback and changes or edits when they arose. She worked with us the entire way. Highly recommended.</p>
-                                    </div>
-                                </div>
-                                <div class="slider-item">
-                                    <!-- Single review
-                                    <div class="single-review swiper-slide">
-                                        <div class="review-header d-flex justify-content-between">
-                                            <div class="review-client">
-                                                <div class="media"><img class="img-fluid rounded-circle client-avatar" src="assets/images/client-2.jpg" alt="Client">
-                                                    <div class="client-details">
-                                                        <h6 class="client-name">John Santana</h6><span class="client-role">Entrepreneur</span>
-                                                    </div>
-                                                </div>
-                                            </div><i class="icon ion-md-quote review-icon"></i>
-                                        </div>
-                                        <p class="review-content">Emma did an excellent creative job, addressing our request quickly, and also providing her own graphic insight, being open to feedback and changes or edits when they arose. She worked with us the entire way. Highly recommended.</p>
-                                    </div>
-                                </div>
-                                <div class="slider-item">
-                                    <!-- Single review
-                                    <div class="single-review swiper-slide">
-                                        <div class="review-header d-flex justify-content-between">
-                                            <div class="review-client">
-                                                <div class="media"><img class="img-fluid rounded-circle client-avatar" src="assets/images/client-3.jpg" alt="Client">
-                                                    <div class="client-details">
-                                                        <h6 class="client-name">Maria Wilson</h6><span class="client-role">Envato Customer</span>
-                                                    </div>
-                                                </div>
-                                            </div><i class="icon ion-md-quote review-icon"></i>
-                                        </div>
-                                        <p class="review-content">Emma did an excellent creative job, addressing our request quickly, and also providing her own graphic insight, being open to feedback and changes or edits when they arose. She worked with us the entire way. Highly recommended.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div> -->
-                        <!-- Pricing section
-                        
-                        <div class="pricing-section single-section">
-                            <div class="row">
-                                <div class="col-12">
-                                    <div class="section-heading">
-                                        <p class="section-description">Get started with my services</p>
-                                        <h2 class="section-title">Choose a Plan</h2>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row align-items-center">
-                                <!-- Single plan
-                        <div class="col-lg-4">
-                            <div class="single-plan mb-4 mb-sm-5"><i class="plan-icon icon ion-md-egg"></i>
-                                <h3 class="plan-type">Standard</h3>
-                                <h2 class="plan-price">$19/month</h2>
-                                <ul class="list-unstyled plan-list">
-                                    <li>Mobile App Design</li>
-                                    <li>Responsive Design</li>
-                                    <li>Database Development</li>
-                                    <li>Web Design</li>
-                                    <li>24/7 Support</li>
-                                </ul><a class="btn button-main button-scheme plan-btn" href="#0" role="button">Get Standard</a>
-                            </div>
-                        </div>
-                        <!-- Single plan
-                        <div class="col-lg-4">
-                            <div class="single-plan mb-4 mb-sm-5"><i class="plan-icon icon ion-ios-rocket"></i>
-                                <h3 class="plan-type">Professional</h3>
-                                <h2 class="plan-price">$29/month</h2>
-                                <ul class="list-unstyled plan-list">
-                                    <li>Mobile App Design</li>
-                                    <li>Responsive Design</li>
-                                    <li>Database Development</li>
-                                    <li>Web Design</li>
-                                    <li>24/7 Support</li>
-                                </ul><a class="btn button-main button-scheme plan-btn" href="#0" role="button">Get Pro</a>
-                            </div>
-                        </div>
-                        <!-- Single plan
-                        <div class="col-lg-4">
-                            <div class="single-plan mb-4 mb-sm-5"><i class="plan-icon icon ion-logo-ionic"></i>
-                                <h3 class="plan-type">Business</h3>
-                                <h2 class="plan-price">$39/month</h2>
-                                <ul class="list-unstyled plan-list">
-                                    <li>Mobile App Design</li>
-                                    <li>Responsive Design</li>
-                                    <li>Database Development</li>
-                                    <li>Web Design</li>
-                                    <li>24/7 Support</li>
-                                </ul><a class="btn button-main button-scheme plan-btn" href="#0" role="button">Get Business</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                -->
-                    </div>
-                </div>
+            <div class="project-overlay">
+              <div class="project-overlay-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </div>
             </div>
-        </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tech">PHP / HTML / CSS</span>
+            <div class="project-name">Corporate Website</div>
+          </div>
+        </a>
+
+        <!-- Project 4 -->
+        <a href="https://divinomhealing.com/" target="_blank" rel="noopener" class="project-card">
+          <div class="project-thumb">
+            <div class="project-thumb-placeholder">
+              <img src="assets/images/divinom-heal.jpg" alt="">
+            </div>
+            <div class="project-overlay">
+              <div class="project-overlay-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tech">Shopify</span>
+            <div class="project-name">E-commerce Store</div>
+          </div>
+        </a>
+
+        <!-- Project 5 -->
+        <a href="https://www.essentiapartners.com.au/" target="_blank" rel="noopener" class="project-card">
+          <div class="project-thumb">
+            <div class="project-thumb-placeholder">
+              <img src="assets/images/essentia.jpg" alt="">
+            </div>
+            <div class="project-overlay">
+              <div class="project-overlay-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tech">HTML / CSS</span>
+            <div class="project-name">Corporate Website</div>
+          </div>
+        </a>
+
+        <!-- Project 6 -->
+        <a href="https://offers.slimspa.ae/weight-loss-program" target="_blank" rel="noopener" class="project-card">
+          <div class="project-thumb">
+            <div class="project-thumb-placeholder">
+              <img src="assets/images/slimspa.jpg" alt="">
+            </div>
+            <div class="project-overlay">
+              <div class="project-overlay-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tech">No Code / SwipePages</span>
+            <div class="project-name">Healthcare Landing Page</div>
+          </div>
+        </a>
+
+        <!-- Project 7 -->
+        <a href="https://digitalambreen.com/" target="_blank" rel="noopener" class="project-card">
+          <div class="project-thumb">
+            <div class="project-thumb-placeholder">
+              <img src="assets/images/da-site.jpg" alt="">
+            </div>
+            <div class="project-overlay">
+              <div class="project-overlay-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tech">WordPress / GeneratePress</span>
+            <div class="project-name">Personal Brand Website</div>
+          </div>
+        </a>
+
+        <!-- Project 8 -->
+        <a href="https://www.proageaestheticsacademy.com/" target="_blank" rel="noopener" class="project-card">
+          <div class="project-thumb">
+            <div class="project-thumb-placeholder">
+              <img src="assets/images/pa.jpg" alt="">
+            </div>
+            <div class="project-overlay">
+              <div class="project-overlay-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tech">Wix</span>
+            <div class="project-name">Corporate Website</div>
+          </div>
+        </a>
+
+        <!-- Project 9 -->
+        <a href="https://altitudeinnovations.com.au/" target="_blank" rel="noopener" class="project-card">
+          <div class="project-thumb">
+            <div class="project-thumb-placeholder">
+              <img src="assets/images/alti.jpg" alt="">
+            </div>
+            <div class="project-overlay">
+              <div class="project-overlay-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tech">HTML / CSS</span>
+            <div class="project-name">Corporate Website</div>
+          </div>
+        </a>
+
+      </div>
     </div>
+  </section>
 
-    <!-- Resume lightbox-->
-    <div class="lightbox-wrapper" id="resume" data-simplebar>
-        <div class="container">
-            <div class="lightbox-close">
-                <div class="close-btn" data-modal-close=""><span class="btn-line"></span></div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <div class="lightbox-content">
-                        <div class="row">
-                            <div class="col-12">
-                                <div class="section-heading page-heading">
-                                    <p class="section-description">Check out my Resume</p>
-                                    <h2 class="section-title">Resume</h2>
-                                    <div class="animated-bar"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Resume section-->
-                        <div class="resume-section single-section">
-                            <div class="row">
-                                <!-- Education part-->
-                                <div class="col-12 col-md-6">
-                                    <div class="col-block education">
-                                        <h3 class="col-title">Education</h3>
-                                        <div class="resume-item"><span class="item-arrow"></span>
-                                            <h5 class="item-title">BA Animation &amp; Graphic Design</h5><span class="item-details">Yeldo Mar Baselios College, Kothamangalam / 2015 - 2018</span>
-                                            <p class="item-description"></p>
-                                        </div>
-                                        <div class="resume-item"><span class="item-arrow"></span>
-                                            <h5 class="item-title">Master Diploma in Multimedia &amp; Animation</h5><span class="item-details">G-Tec Computer Education, Piravom / 2012 - 2014</span>
-                                            <p class="item-description"></p>
-                                        </div>
-                                        <!--<div class="resume-item"><span class="item-arrow"></span>
-                                            <h5 class="item-title">Master Degree</h5><span class="item-details">Harvard University / 2012 - 2015</span>
-                                            <p class="item-description">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio quo repudiandae.</p>
-                                        </div> -->
-                                    </div>
-                                </div>
-                                <!-- Experience part-->
-                                <div class="col-12 col-md-6">
-                                    <div class="col-block experience">
-                                        <h3 class="col-title">Experience</h3>
-                                        
-                                        <div class="resume-item"><span class="item-arrow"></span>
-                                            <h5 class="item-title">HTML Developer</h5><span class="item-details">Riosis Pvt Ltd, Perinthalmanna / 2022 Dec - Present</span>
-                                            <p class="item-description">Skills : HTML5, CSS, Bootstrap, SCSS, Tailwind, JavaScript, VueJs/NuxtJs, Photoshop, Illustrator, Figma, XD </p>
-                                        </div>
-                                        
-                                        <div class="resume-item"><span class="item-arrow"></span>
-                                            <h5 class="item-title">HTML Developer</h5><span class="item-details">Exiox Software Solutions, Trivandrum / 2022 Sept - 2022 Dec</span>
-                                            <p class="item-description">Skills : HTML5, CSS, Bootstrap, jQuery, JavaScript, XD, Photoshop</p>
-                                        </div>
-                                        <div class="resume-item"><span class="item-arrow"></span>
-                                            <h5 class="item-title">Web Developer</h5><span class="item-details">Doodlezz India Pvt LTD, Mumbai / 2020 Aug - 2022 Sept</span>
-                                            <p class="item-description"> HTML5, CSS, Bootstrap, SCSS, JavaScript, WordPress, Photoshop, Flash, Illustrator, XD, InDesign</p>
-                                        </div>
-                                        <div class="resume-item"><span class="item-arrow"></span>
-                                            <h5 class="item-title">UI Engineer</h5><span class="item-details">Penodia IT Solutions, Kakkanad / 2019 Jun - 2020 Jul</span>
-                                            <p class="item-description">Skills : HTML5, CSS, Bootstrap, JavaScript, jQuery, Photoshop, Illustrator, Elementor, Visual Composer, GeneratePress, WordPress </p>
-                                        </div>
-                                        <div class="resume-item"><span class="item-arrow"></span>
-                                          <h5 class="item-title">Video Editor</h5><span class="item-details">Soul Media, Muvattupuzha / 2017 Aug - 2019 May</span>
-                                          <p class="item-description">Skills: Adobe Premiere Pro, After Effects, Photoshop</p>
-                                      </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Skills section-->
-                        <div class="skills-section single-section">
-                            <div class="row">
-                                <div class="col-12">
-                                    <div class="section-heading">
-                                        <p class="section-description">My level of knowledge in some tools</p>
-                                        <h2 class="section-title">My Skills</h2>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="col-12 col-md-6 col-lg-4">
-                                    <div class="single-skill" data-percentage="95">
-                                        <div class="skill-info"><span class="skill-name">HTML/CSS/SASS</span><span class="skill-percentage"></span></div>
-                                        <div class="progress skill-progress">
-                                            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
-                                        </div>
-                                    </div>
-                                    <div class="single-skill" data-percentage="40">
-                                        <div class="skill-info"><span class="skill-name">Vue.js</span><span class="skill-percentage"></span></div>
-                                        <div class="progress skill-progress">
-                                            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
-                                        </div>
-                                    </div>
-                                    <div class="single-skill" data-percentage="50">
-                                        <div class="skill-info"><span class="skill-name">JavaScript</span><span class="skill-percentage"></span></div>
-                                        <div class="progress skill-progress">
-                                            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
-                                        </div>
-                                    </div>
-                                    <div class="single-skill" data-percentage="80">
-                                        <div class="skill-info"><span class="skill-name">Bootstrap</span><span class="skill-percentage"></span></div>
-                                        <div class="progress skill-progress">
-                                            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
-                                        </div>
-                                    </div>
-                                    <div class="single-skill" data-percentage="60">
-                                        <div class="skill-info"><span class="skill-name">JQuery</span><span class="skill-percentage"></span></div>
-                                        <div class="progress skill-progress">
-                                            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
-                                        </div>
-                                    </div>
-                                </div>
-                                
-                                <div class="col-12 col-md-6 col-lg-4">                                    
-                                    <div class="single-skill" data-percentage="50">
-                                        <div class="skill-info"><span class="skill-name">Git</span><span class="skill-percentage"></span></div>
-                                        <div class="progress skill-progress">
-                                            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
-                                        </div>
-                                    </div>
-                                    <div class="single-skill" data-percentage="80">
-                                        <div class="skill-info"><span class="skill-name">GeneratePress</span><span class="skill-percentage"></span></div>
-                                        <div class="progress skill-progress">
-                                            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
-                                        </div>
-                                    </div>
-                                    <div class="single-skill" data-percentage="90">
-                                        <div class="skill-info"><span class="skill-name">Elementor</span><span class="skill-percentage"></span></div>
-                                        <div class="progress skill-progress">
-                                            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
-                                        </div>
-                                    </div>
-                                    <div class="single-skill" data-percentage="60">
-                                        <div class="skill-info"><span class="skill-name">XD</span><span class="skill-percentage"></span></div>
-                                        <div class="progress skill-progress">
-                                            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
-                                        </div>
-                                    </div>
-                                    <div class="single-skill" data-percentage="30">
-                                        <div class="skill-info"><span class="skill-name">Figma</span><span class="skill-percentage"></span></div>
-                                        <div class="progress skill-progress">
-                                            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
-                                        </div>
-                                    </div>
-                                </div>
-                                
-                                <div class="col-12 col-md-6 col-lg-4">
-                                    <div class="single-skill" data-percentage="80">
-                                        <div class="skill-info"><span class="skill-name">Photoshop</span><span class="skill-percentage"></span></div>
-                                        <div class="progress skill-progress">
-                                            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
-                                        </div>
-                                    </div>
-                                    <div class="single-skill" data-percentage="80">
-                                        <div class="skill-info"><span class="skill-name">Illustrator</span><span class="skill-percentage"></span></div>
-                                        <div class="progress skill-progress">
-                                            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
-                                        </div>
-                                    </div>
-                                    <div class="single-skill" data-percentage="85">
-                                        <div class="skill-info"><span class="skill-name">InDesign</span><span class="skill-percentage"></span></div>
-                                        <div class="progress skill-progress">
-                                            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
-                                        </div>
-                                    </div>
-                                    <div class="single-skill" data-percentage="95">
-                                        <div class="skill-info"><span class="skill-name">Premiere Pro</span><span class="skill-percentage"></span></div>
-                                        <div class="progress skill-progress">
-                                            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
-                                        </div>
-                                    </div>                                    
-                                    <div class="single-skill" data-percentage="45">
-                                        <div class="skill-info"><span class="skill-name">Maya</span><span class="skill-percentage"></span></div>
-                                        <div class="progress skill-progress">
-                                            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"></div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Video section-->
-                        <div class="video-section single-section">
-                            <div class="row align-items-center">
-                                <div class="col-12 col-lg-6 content-part">
-                                    <h3 class="video-title">Take a look at my animated shortfilm</h3>
-                                    <p class="video-description"></p>
-                                </div>
-                                <div class="col-12 col-lg-6 video-part"><a class="media-lightbox" href="https://www.youtube.com/embed/rfu7ohQLFOg" data-lightbox>
-                                        <div class="embed-responsive embed-responsive-16by9">
-                                            <div class="embed-responsive-item element-cover-bg"><span class="play-wrapper"><i class="icon ion-md-play"></i></span></div>
-                                        </div>
-                                    </a></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+  <!-- ── FOOTER ── -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <div class="footer-name">Shan <span>Thomas.</span></div>
+          <a href="mailto:shanthomas013@gmail.com" class="footer-email">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            shanthomas013@gmail.com
+          </a>
         </div>
+        <div class="footer-right">
+          <div class="social-links">
+            <!-- Replace # with your actual profile URLs -->
+            <a href="https://www.linkedin.com/in/shan-thomas-01305/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://www.instagram.com/sha_an____/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              Instagram
+            </a>
+            <a href="https://www.facebook.com/shanthomas05/" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              Facebook
+            </a>
+          </div>
+          <p class="footer-copy">&copy; 2026 Shan Thomas. All rights reserved.</p>
+        </div>
+      </div>
     </div>
-
-    <!-- Portfolio lightbox-->
-    <div class="lightbox-wrapper" id="portfolio" data-simplebar>
-        <div class="container">
-            <div class="lightbox-close">
-                <div class="close-btn" data-modal-close=""><span class="btn-line"></span></div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <div class="lightbox-content">
-                        <div class="row">
-                            <div class="col-12">
-                                <div class="section-heading page-heading">
-                                    <p class="section-description">Showcasing some of my best work</p>
-                                    <h2 class="section-title">Portfolio</h2>
-                                    <div class="animated-bar"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Portfolio section-->
-                        <div class="portfolio-section single-section">
-                            <div class="row">
-                                <!-- Filter nav-->
-                                <div class="col-12">
-                                    <ul class="list-inline filter-control" role="group" aria-label="Filter Control">
-                                        <li class="list-inline-item tab-active" data-filter="*">All</li>
-                                        <li class="list-inline-item" data-filter=".graphic-design">Graphic</li>
-                                        <li class="list-inline-item" data-filter=".web-design">Web</li>
-                                        <li class="list-inline-item" data-filter=".videos">Videos</li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <!-- Thumbnail list-->
-                            <div class="portfolio-grid row">
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://www.pkca.com.au/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/pkca.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-                              <!-- Single item-->
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 videos">
-                                <a class="portfolio-item" href="https://www.youtube.com/watch?v=qgPOd2Vjgkw" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/video-demo-reel.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">3D Modeling - Demoreel</h6>
-                                      <span class="content-more">Autodesk Maya</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item"  href="https://www.hlri.org.au/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/screencapture-hlri-org-au-2023-04-03-10_31_31.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-                              <!-- Single item-->
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 videos">
-                                <a class="portfolio-item" href="https://www.youtube.com/watch?v=QveyE2R26Lg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/video-ants.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">2D Animation Shortfilm</h6>
-                                      <span class="content-more">Adobe Animate</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/Alfaaw-artwork-1080X1080.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/Alfaaw-artwork-1080X1080.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://altitudeinnovations.com.au/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/web-altitude-innovation.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-                              <!-- Single item-->
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/al-wasimi-season_02.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/al-wasimi-season_02.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 videos">
-                                <a class="portfolio-item" href="https://www.youtube.com/watch?v=rfu7ohQLFOg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/video-shortfilm.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">3D Animation Shortfilm</h6>
-                                      <span class="content-more">Autodesk Maya</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://rileylawllc.com/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/web-greeley.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-                              <!-- Single item-->
-                                
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://brindledigital.com/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/web-brndle.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-                              <!-- Single item-->
-
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://rio.brindledigital.com/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/web-ch.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://www.horizonlandscape.com/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/web-horizon-land.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-                              <!-- Single item-->
-
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://hustleworkshopco.com/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/web-hustle.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://www.jensenscafe.com/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/web-jensens.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-                              
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://markerbuilders.com/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/screencapture-markerbuilders-2023-04-03-10_57_28.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                                <!-- Single item-->
-                                <div class="single-item col-6 col-lg-4 web-design">
-                                  <a class="portfolio-item" href="https://mineralresourcesinc.com/" target="_blank">
-                                    <div class="portfolio-wrapper">
-                                      <img class="img-fluid" alt="Item" src="assets/images/web-mineral-res.png">
-                                      <div class="item-content">
-                                        <h6 class="content-title">Web</h6>
-                                        <span class="content-more">More Info</span>
-                                      </div>
-                                    </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://pinetop.brindledigital.com/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/web-pinetop.png">
-                                      <div class="item-content">
-                                        <h6 class="content-title">Web</h6>
-                                        <span class="content-more">More Info</span>
-                                      </div>
-                                  </div>
-                                </a>
-                              </div>
-
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://www.robbinsandco.com.au/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/web-robbins.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://www.prosperadvisory.com.au/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/web-zz.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://cambriadental.co.uk/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/screencapture-cambriadental-co-uk-2023-04-03-11_26_55.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://www.essentiapartners.com.au/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/screencapture-essentiapartners-au-2023-04-03-11_28_36.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://auraglobalschools.com/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/screencapture-auraglobalschools-2023-04-03-11_30_00.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://apply4mba.com/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/screencapture-apply4mba-2023-04-03-11_31_25.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://leoscales.riosis.com/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/screencapture-leoscales-riosis-2023-04-03-11_32_58.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://keyush.com/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/screencapture-keyush-2023-04-03-11_34_04.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://www.horizonlandscape.com/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/screencapture-horizonlandscape-2023-04-03-11_39_53.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://sevensigma.in/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/screencapture-sevensigma-in-2023-04-03-11_41_12.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://cloudxchange.io/ " target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/screencapture-cloudxchange-io-2023-04-03-11_43_17.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://admission.apply4mba.com/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/screencapture-admission-apply4mba-2023-04-03-11_44_50.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 web-design">
-                                <a class="portfolio-item" href="https://www.dayageneralhospital.com/" target="_blank">
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/screencapture-dayageneralhospital-2023-04-03-11_46_17.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Web</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 videos">
-                                <a class="portfolio-item" href="https://www.youtube.com/watch?v=gFG4q1ZJS-A&t=7s" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/video-shortfilm-jump.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">3D Animation Shortfilm</h6>
-                                      <span class="content-more">Autodesk Maya</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 videos">
-                                <a class="portfolio-item" href="https://www.youtube.com/watch?v=HtjuTYzEqrU" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/video-villa-model.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">3D Modeling</h6>
-                                      <span class="content-more">Autodesk Maya</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 videos">
-                                <a class="portfolio-item" href="https://www.youtube.com/watch?v=RmH2OLqImuk" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/video-song-mix.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Video Editing - Song Mix</h6>
-                                      <span class="content-more">Adobe Premiere Pro</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 videos">
-                                <a class="portfolio-item" href="https://www.youtube.com/watch?v=z_21TfC1o4I" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/video-trailer-mix.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Video Editing - Trailer Mix</h6>
-                                      <span class="content-more">Adobe Premiere Pro</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 videos">
-                                <a class="portfolio-item" href="https://www.youtube.com/watch?v=6Qu1IB1USFs" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/video-song-mix-2.png">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Video Editing - Song Mix</h6>
-                                      <span class="content-more">Adobe Premiere Pro</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/check-quality-03.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/check-quality-03.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/clean_water_clear_02.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/clean_water_clear_02.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/Customer-updated.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/Customer-updated.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/Dreams_of_your_child-01.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/Dreams_of_your_child-01.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/exercise.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/exercise.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/healthy_family_02.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/healthy_family_02.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/healthy-food.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/healthy-food.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/leave_no_trace_4.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/leave_no_trace_4.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/Leg_piece.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/Leg_piece.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/Lets_make_grill_chicken_2.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/Lets_make_grill_chicken_2.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/Leg_piece.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/live_well_re.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/nutrients.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/nutrients.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/OISB_Artwork_01-01.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/OISB_Artwork_01-01.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/OISB_Artwork_03.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/OISB_Artwork_03.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/one_click_information_with-01.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/one_click_information_with-01.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/poster-re-02.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/poster-re-02.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/quality_3.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/quality_3.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/Romana_calcium_for_healthy_bones.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/Romana_calcium_for_healthy_bones.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/satisfaction_4.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/satisfaction_4.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/Secret_of_a_happy_life-01.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/Secret_of_a_happy_life-01.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/summer.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/summer.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/When_you_can_plan-01.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/When_you_can_plan-01.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/zenlayer_diwali_linkedin_artwork.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/zenlayer_diwali_linkedin_artwork.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                              <!-- Single item-->
-                              <div class="single-item col-6 col-lg-4 graphic-design">
-                                <a class="portfolio-item" href="assets/images/Dussehra-7.jpg" data-lightbox>
-                                  <div class="portfolio-wrapper">
-                                    <img class="img-fluid" alt="Item" src="assets/images/Dussehra-7.jpg">
-                                    <div class="item-content">
-                                      <h6 class="content-title">Social Media Poster</h6>
-                                      <span class="content-more">More Info</span>
-                                    </div>
-                                  </div>
-                                </a>
-                              </div>
-
-                                <!-- Single item-->
-                                <div class="single-item col-6 col-lg-4 graphic-design"><a class="portfolio-item" href="assets/images/conservation_updated.jpg" data-lightbox>
-                                        <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="assets/images/conservation_updated.jpg">
-                                            <div class="item-content">
-                                                <h6 class="content-title">Social Media Poster</h6><span class="content-more">More Info</span>
-                                            </div>
-                                        </div>
-                                    </a></div>
-                                    
-                                <!-- Single item-->
-                                <div class="single-item col-6 col-lg-4 graphic-design"><a class="portfolio-item" href="assets/images/OISB_Artwork_02-02.jpg" data-lightbox>
-                                        <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="assets/images/OISB_Artwork_02-02.jpg">
-                                            <div class="item-content">
-                                                <h6 class="content-title">Social Media Poster</h6><span class="content-more">More Info</span>
-                                            </div>
-                                        </div>
-                                    </a></div>
-                                <!-- Single item-->
-                                <div class="single-item col-6 col-lg-4 graphic-design"><a class="portfolio-item" href="assets/images/Be_hydrated_artwork_high_resolution.jpg" data-lightbox>
-                                        <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="assets/images/Be_hydrated_artwork_high_resolution.jpg">
-                                            <div class="item-content">
-                                                <h6 class="content-title">Social Media Poster</h6><span class="content-more">More Info</span>
-                                            </div>
-                                        </div>
-                                    </a></div>
-                                <!-- Single item-->
-                                <div class="single-item col-6 col-lg-4 graphic-design"><a class="portfolio-item" href="assets/images/celeb.jpg" data-lightbox>
-                                        <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="assets/images/celeb.jpg">
-                                            <div class="item-content">
-                                                <h6 class="content-title">Social Media Poster</h6><span class="content-more">More Info</span>
-                                            </div>
-                                        </div>
-                                    </a></div>
-                                <!-- Single item-->
-                                <div class="single-item col-6 col-lg-4 graphic-design"><a class="portfolio-item" href="assets/images/remeber-romana.jpg" data-lightbox>
-                                        <div class="portfolio-wrapper"><img class="img-fluid" alt="Item" src="assets/images/remeber-romana.jpg">
-                                            <div class="item-content">
-                                                <h6 class="content-title">Social Media Poster</h6><span class="content-more">More Info</span>
-                                            </div>
-                                        </div>
-                                    </a></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Blog lightbox
-    <div class="lightbox-wrapper" id="blog" data-simplebar>
-        <div class="container">
-            <div class="lightbox-close">
-                <div class="close-btn" data-modal-close=""><span class="btn-line"></span></div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <div class="lightbox-content">
-                        <div class="row">
-                            <div class="col-12">
-                                <div class="section-heading page-heading">
-                                    <p class="section-description">Check out my latest blog posts</p>
-                                    <h2 class="section-title">My Blog</h2>
-                                    <div class="animated-bar"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Blog section
-                        <div class="blog-section single-section">
-                            <div class="row justify-content-center">
-                                <!-- Single post
-                                <div class="col-12 col-sm-8 col-lg-4">
-                                    <div class="card single-post"><a class="post-img" href="#0"><img class="card-img-top" src="assets/images/post-1.jpg" alt="Blog post"><span class="content-date">11 Dec, 20</span></a>
-                                        <div class="card-body post-content"><a href="#0">
-                                                <h5 class="card-title content-title">Top tools for Photographers</h5>
-                                            </a>
-                                            <p class="card-text content-description">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore, porro rem quod illo quam, eum alias id, repellendus magni, quas.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Single post
-                                <div class="col-12 col-sm-8 col-lg-4">
-                                    <div class="card single-post"><a class="post-img" href="#0"><img class="card-img-top" src="assets/images/post-2.jpg" alt="Blog post"><span class="content-date">12 Aug, 20</span></a>
-                                        <div class="card-body post-content"><a href="#0">
-                                                <h5 class="card-title content-title">Take a tour of my office</h5>
-                                            </a>
-                                            <p class="card-text content-description">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore, porro rem quod illo quam, eum alias id, repellendus magni, quas.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Single post
-                                <div class="col-12 col-sm-8 col-lg-4">
-                                    <div class="card single-post"><a class="post-img" href="#0"><img class="card-img-top" src="assets/images/post-3.jpg" alt="Blog post"><span class="content-date">4 Feb, 20</span></a>
-                                        <div class="card-body post-content"><a href="#0">
-                                                <h5 class="card-title content-title">How i became a Web Designer</h5>
-                                            </a>
-                                            <p class="card-text content-description">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore, porro rem quod illo quam, eum alias id, repellendus magni, quas.</p>
-                                        </div>
-                                    </div>
-                                </div><!-- Single post
-                                <div class="col-12 col-sm-8 col-lg-4">
-                                    <div class="card single-post"><a class="post-img" href="#0"><img class="card-img-top" src="assets/images/post-4.jpg" alt="Blog post"><span class="content-date">11 Dec, 19</span></a>
-                                        <div class="card-body post-content"><a href="#0">
-                                                <h5 class="card-title content-title">How to improve work performance</h5>
-                                            </a>
-                                            <p class="card-text content-description">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore, porro rem quod illo quam, eum alias id, repellendus magni, quas.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Single post
-                                <div class="col-12 col-sm-8 col-lg-4">
-                                    <div class="card single-post"><a class="post-img" href="#0"><img class="card-img-top" src="assets/images/post-5.jpg" alt="Blog post"><span class="content-date">15 Nov, 19</span></a>
-                                        <div class="card-body post-content"><a href="#0">
-                                                <h5 class="card-title content-title">How to work from home</h5>
-                                            </a>
-                                            <p class="card-text content-description">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore, porro rem quod illo quam, eum alias id, repellendus magni, quas.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Single post
-                                <div class="col-12 col-sm-8 col-lg-4">
-                                    <div class="card single-post"><a class="post-img" href="#0"><img class="card-img-top" src="assets/images/post-6.jpg" alt="Blog post"><span class="content-date">8 Aug, 19</span></a>
-                                        <div class="card-body post-content"><a href="#0">
-                                                <h5 class="card-title content-title">How to enjoy your business trip</h5>
-                                            </a>
-                                            <p class="card-text content-description">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore, porro rem quod illo quam, eum alias id, repellendus magni, quas.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div> -->
-
-    <!-- Contact lightbox-->
-    <div class="lightbox-wrapper" id="contact" data-simplebar>
-        <div class="container">
-            <div class="lightbox-close">
-                <div class="close-btn" data-modal-close=""><span class="btn-line"></span></div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <div class="lightbox-content">
-                        <div class="row">
-                            <div class="col-12">
-                                <div class="section-heading page-heading">
-                                    <p class="section-description">Feel free to contact me anytimes</p>
-                                    <h2 class="section-title">Get in Touch</h2>
-                                    <div class="animated-bar"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Contact section-->
-                        <div class="contact-section single-section">
-                            <div class="row">
-                                <!-- Contact form-->
-                                <div class="col-12 col-lg-7">
-                                    <form class="contact-form" id="contact-form" action="contact.php">
-                                        <h4 class="content-title">Message Me</h4>
-                                        <div class="row">
-                                            <div class="col-12 col-md-6 form-group"><input class="form-control" id="contact-name" type="text" name="name" placeholder="Name" required=""></div>
-                                            <div class="col-12 col-md-6 form-group"><input class="form-control" id="contact-email" type="email" name="email" placeholder="Email" required=""></div>
-                                            <div class="col-12 form-group"><input class="form-control" id="contact-subject" type="text" name="subject" placeholder="Subject"></div>
-                                            <div class="col-12 form-group form-message"><textarea class="form-control" id="contact-message" name="message" placeholder="Message" rows="5" required=""></textarea></div>
-                                            <div class="col-12 form-submit"><button class="btn button-main button-scheme" id="contact-submit" type="submit">Send Message</button>
-                                                <p class="contact-feedback"></p>
-                                            </div>
-                                        </div>
-                                    </form>
-                                </div>
-                                <!-- Contact info-->
-                                <div class="col-12 col-lg-5">
-                                    <div class="contact-info">
-                                        <h4 class="content-title">Contact Info</h4>
-                                        <p class="info-description">Always available for freelance work if the right project comes along, Feel free to contact me!</p>
-                                        <ul class="list-unstyled list-info">
-                                            <li>
-                                                <div class="media align-items-center"><span class="info-icon"><i class="icon ion-logo-ionic"></i></span>
-                                                    <div class="media-body info-details">
-                                                        <h6 class="info-type">Name</h6><span class="info-value">Shan Thomas</span>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <li>
-                                                <div class="media align-items-center"><span class="info-icon"><i class="icon ion-md-map"></i></span>
-                                                    <div class="media-body info-details">
-                                                        <h6 class="info-type">Location</h6><span class="info-value">Piramadom North, Muvattupuzha, Kerala, India</span>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <li>
-                                                <div class="media align-items-center"><span class="info-icon"><i class="icon ion-md-call"></i></span>
-                                                    <div class="media-body info-details">
-                                                        <h6 class="info-type">Call Me</h6><span class="info-value"><a href="tel:+919495067495">+91 9495 06 7495</a></span>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                            <li>
-                                                <div class="media align-items-center"><span class="info-icon"><i class="icon ion-md-send"></i></span>
-                                                    <div class="media-body info-details">
-                                                        <h6 class="info-type">Email Me</h6><span class="info-value"><a href="mailto:shanthomas013@gmail.com">shanthomas013@gmail.com</a></span>
-                                                    </div>
-                                                </div>
-                                            </li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- removeIf(customizerDist)-->
-    <div class="demo-tool">
-        <div class="tool-wrapper">
-            <span class="tool-toggler"><i class="icon ion-md-settings"></i></span>
-            <div class="tool-box">
-                <ul class="list-inline single-block color-switcher">
-                    <li class="list-inline-item" style="background-color: #2c31ff;" data-path="css/colors/main-blueviolet.css"></li>
-                    <li class="list-inline-item" style="background-color: #3460D1;" data-path="css/colors/main-nightskyblue.css"></li>
-                    <li class="list-inline-item" style="background-color: #EE3158;" data-path="css/colors/main-redpink.css"></li>
-                    <li class="list-inline-item" style="background-color: #007bff;" data-path="css/colors/main-blue.css"></li>
-                    <li class="list-inline-item" style="background-color: #17a2b8;" data-path="css/colors/main-cyan.css"></li>
-                    <li class="list-inline-item" style="background-color: #3365b0;" data-path="css/colors/main-darkblue.css"></li>
-                    <li class="list-inline-item" style="background-color: #a435b7;" data-path="css/colors/main-darkmagenta.css"></li>
-                    <li class="list-inline-item" style="background-color: #c93e70;" data-path="css/colors/main-darkpink.css"></li>
-                    <li class="list-inline-item" style="background-color: #bf2a3d;" data-path="css/colors/main-darkred.css"></li>
-                    <li class="list-inline-item" style="background-color: #28a745;" data-path="css/colors/main-green.css"></li>
-                    <li class="list-inline-item" style="background-color: #6610f2;" data-path="css/colors/main-indigo.css"></li>
-                    <li class="list-inline-item" style="background-color: #fd7e14;" data-path="css/colors/main-orange.css"></li>
-                    <li class="list-inline-item" style="background-color: #e83e8c;" data-path="css/colors/main-pink.css"></li>
-                    <li class="list-inline-item" style="background-color: #6f42c1;" data-path="css/colors/main-purple.css"></li>
-                    <li class="list-inline-item" style="background-color: #dc3545;" data-path="css/colors/main-red.css"></li>
-                    <li class="list-inline-item" style="background-color: #20c997;" data-path="css/colors/main-teal.css"></li>
-                    <li class="list-inline-item" style="background-color: #333;" data-path="css/colors/main-dark.css"></li>
-                    <li class="list-inline-item" style="background-color: #78b230;" data-path="css/colors/main-yellowgreen.css"></li>
-                    <li class="list-inline-item" style="background-color: #E16F7C;" data-path="css/colors/main-tangopink.css"></li>
-                    <li class="list-inline-item" style="background-color: #6F73D2;" data-path="css/colors/main-moodyblue.css"></li>
-                    <li class="list-inline-item" style="background-color: #664C43;" data-path="css/colors/main-brown.css"></li>
-                    <li class="list-inline-item" style="background-color: #4770D9;" data-path="css/colors/main-royalblue.css"></li>
-                    <li class="list-inline-item" style="background-color: #ffb100;" data-path="css/colors/main-darkyellow.css"></li>
-                </ul>
-                <div class="single-block buy-btn mb-0">
-                    <a class="btn btn-success btn-sm" target="_blank" href="https://themeforest.net/item/kitzu-personal-portfolio-template/26075107" role="button">Buy Kitzu</a>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- endremoveIf(customizerDist)-->
-
-
-    <!-- Scripts-->
-    <script src="assets/js/jquery.min.js"></script>
-    <script src="assets/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
-    <script src="assets/js/isotope.pkgd.min.js"></script>
-    <script src="assets/js/animatedModal.js"></script>
-    <script src="assets/js/tiny-slider.js"></script>
-    <script src="assets/js/lity.min.js"></script>
-    <script src="assets/js/simplebar.min.js"></script>
-    <script src="assets/js/jquery.mb.YTPlayer.min.js"></script>
-    <script src="assets/js/main.js"></script>
-    <!-- Custom JS (Add your custom JS scripts to this file)-->
-    <script src="assets/js/custom.js"></script>
-    <!-- removeIf(customizerDist)-->
+  </footer>
 
 </body>
-
 </html>
