@@ -614,3 +614,17 @@
     @media(max-width:360px) {
       .tools-grid { grid-template-columns: repeat(2, 1fr); }
     }
+    /* ─── Tools category description line ─── */
+    .tools-cat-desc {
+      font-size: 13px;
+      color: rgba(255,255,255,0.35);
+      font-weight: 300;
+      line-height: 1.6;
+      margin-bottom: 16px;
+      max-width: 620px;
+    }
+
+    /* ─── Education grid: cap at 2 columns ─── */
+    .edu-grid {
+      max-width: 700px;
+    }
